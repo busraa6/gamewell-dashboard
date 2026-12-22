@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="36" viewBox="0 0 190 36" role="img" aria-label="GameWell">
+  <g fill="none" stroke="#2ad4b4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 7h18c6 0 9 5 9 11s-3 11-7 11c-4 0-5-5-8-5h-6c-3 0-4 5-8 5s-7-5-7-11 3-11 9-11z"/>
+    <path d="M9 17h5l2-5 4 10 3-7 1.5 2h8"/>
+  </g>
+  <text x="50" y="25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#e8eef5">Game<tspan fill="#2ad4b4">Well</tspan></text>
+</svg>
